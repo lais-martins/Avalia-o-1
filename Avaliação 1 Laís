@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabela de Temperaturas</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef6f8;
+            margin: 40px;
+        }
+        h1 {
+            text-align: center;
+            color: #005577;
+        }
+        table {
+            width: 80%;
+            margin: 20px auto;
+            border-collapse: collapse;
+            background-color: #ffffff;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        th, td {
+            border: 1px solid #cccccc;
+            padding: 10px;
+            text-align: center;
+        }
+        th {
+            background-color: #0099cc;
+            color: white;
+        }
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+        caption {
+            caption-side: top;
+            font-weight: bold;
+            margin-bottom: 10px;
+            font-size: 1.2em;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Tabela de Temperaturas Médias</h1>
+
+    <table>
+        <caption>Temperaturas Médias (°C) em 2025</caption>
+        <thead>
+            <tr>
+                <th>Cidade</th>
+                <th>Janeiro</th>
+                <th>Abril</th>
+                <th>Julho</th>
+                <th>Outubro</th>
+                <th>Média Anual</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>São Paulo</td>
+                <td>25</td>
+                <td>22</td>
+                <td>18</td>
+                <td>23</td>
+                <td>22</td>
+            </tr>
+            <tr>
+                <td>Rio de Janeiro</td>
+                <td>30</td>
+                <td>27</td>
+                <td>22</td>
+                <td>28</td>
+                <td>27</td>
+            </tr>
+            <tr>
+                <td>Curitiba</td>
+                <td>21</td>
+                <td>18</td>
+                <td>14</td>
+                <td>19</td>
+                <td>18</td>
+            </tr>
+            <tr>
+                <td>Salvador</td>
+                <td>29</td>
+                <td>27</td>
+                <td>25</td>
+                <td>28</td>
+                <td>27</td>
+            </tr>
+            <tr>
+                <td>Brasília</td>
+                <td>26</td>
+                <td>23</td>
+                <td>20</td>
+                <td>24</td>
+                <td>23</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
